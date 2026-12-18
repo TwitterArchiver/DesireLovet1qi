@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2104134446232535040"
+      ],
+      "media_source_tweet_id": [
+        "2104134451513135354"
+      ]
+    },
+    "author_id": "2013209398395752448",
+    "conversation_id": "2104518278353998333",
+    "created_at": "2026-09-28T10:27:12.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-28T11:27:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104518278353998333"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1575765089030139905",
+          "start": 3,
+          "username": "wodanggangqiang"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qoTU07oLcR",
+          "end": 50,
+          "expanded_url": "https://x.com/wodanggangqiang/status/2104134451513135354/photo/1",
+          "media_key": "3_2104134446232535040",
+          "start": 27,
+          "url": "https://t.co/qoTU07oLcR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104518278353998333",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2104134446232535040"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104134451513135354",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wodanggangqiang: 天使小区。 https://t.co/qoTU07oLcR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1474,
+        "media_key": "3_2104134446232535040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTNjIXNagAAVzOi.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104134446232535040"
+          ],
+          "media_source_tweet_id": [
+            "2104134451513135354"
+          ]
+        },
+        "author_id": "2013209398395752448",
+        "conversation_id": "2104518278353998333",
+        "created_at": "2026-09-28T10:27:12.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T11:27:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104518278353998333"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1575765089030139905",
+              "start": 3,
+              "username": "wodanggangqiang"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qoTU07oLcR",
+              "end": 50,
+              "expanded_url": "https://x.com/wodanggangqiang/status/2104134451513135354/photo/1",
+              "media_key": "3_2104134446232535040",
+              "start": 27,
+              "url": "https://t.co/qoTU07oLcR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104518278353998333",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2104134446232535040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104134451513135354",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wodanggangqiang: 天使小区。 https://t.co/qoTU07oLcR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104134446232535040"
+          ]
+        },
+        "author_id": "1575765089030139905",
+        "conversation_id": "2104134451513135354",
+        "created_at": "2026-09-27T09:02:00.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T10:02:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104134451513135354"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qoTU07oLcR",
+              "end": 29,
+              "expanded_url": "https://x.com/wodanggangqiang/status/2104134451513135354/photo/1",
+              "media_key": "3_2104134446232535040",
+              "start": 6,
+              "url": "https://t.co/qoTU07oLcR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104134451513135354",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2104134446232535040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 6325,
+          "like_count": 472,
+          "quote_count": 0,
+          "reply_count": 27,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "天使小区。 https://t.co/qoTU07oLcR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-01-19T11:20:17.000Z",
+        "description": "小咲 精神状态一般\n🚪52纯绿 半绿私 不接非绿没有线下\n我闺蜜@HatSune_R1n\n我妈妈@laijasoon0724_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 32,
+                "username": "HatSune_R1n"
+              },
+              {
+                "end": 63,
+                "start": 48,
+                "username": "laijasoon0724_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/desirelovet1qi",
+                "end": 23,
+                "expanded_url": "https://ngl.link/desirelovet1qi",
+                "start": 0,
+                "url": "https://t.co/1k4V17YOY0"
+              }
+            ]
+          }
+        },
+        "id": "2013209398395752448",
+        "is_identity_verified": false,
+        "location": "^猫猫天国行くよ^",
+        "most_recent_tweet_id": "2104518278353998333",
+        "name": "愛歌",
+        "pinned_tweet_id": "2096877217439707540",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2013209398395752448/1776056737",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043464203944747008/Seln5ql5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1475,
+          "following_count": 541,
+          "like_count": 1046,
+          "listed_count": 1,
+          "media_count": 196,
+          "tweet_count": 1376
+        },
+        "url": "https://t.co/1k4V17YOY0",
+        "username": "DesireLovet1qi",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-30T08:31:04.000Z",
+        "description": "独立而自由的灵魂，才是幸福之源。做自己，比任何事情都重要。",
+        "id": "1575765089030139905",
+        "is_identity_verified": true,
+        "location": "Japan",
+        "most_recent_tweet_id": "2104507638398738812",
+        "name": "我当刚强壮胆",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1575765089030139905/1716443792",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1961052065981194240/mj8Sddub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31829,
+          "following_count": 590,
+          "like_count": 40982,
+          "listed_count": 96,
+          "media_count": 10925,
+          "tweet_count": 30421
+        },
+        "url": "",
+        "username": "wodanggangqiang",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
